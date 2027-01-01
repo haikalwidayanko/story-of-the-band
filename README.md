@@ -1,10 +1,10 @@
-# Drum & Fame
+# Band of Fame
 
-*Formerly Story of The Band.*
+*Formerly Drum & Fame and Story of The Band.*
 
 A 3D drumming game about a band working its way up, from a garage to a stadium. By KoKei Studios.
 
-**[Download the Windows installer](https://github.com/haikalwidayanko/story-of-the-band/releases/latest)** and run the `DrumAndFame-Setup` file.
+**[Download the Windows installer](https://github.com/haikalwidayanko/story-of-the-band/releases/latest)** and run the `BandOfFame-Setup` file.
 
 Play with a keyboard, a game controller, or a MIDI drum kit, in English or Indonesian. The game checks this page for updates and installs them from the main menu, so you don't have to reinstall.
 
